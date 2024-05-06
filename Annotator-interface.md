@@ -2,7 +2,7 @@
 When teacher reviews a quiz attempt by student and clicks on **Make comment or override mark** of a question attempt, teacher is taken to comment.php where the annotate buttons are visible adjacent to each file uploaded by student.
 <div align = "center">
 <table><tr><td>
-<img src = "https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/ef8c7e8f-808a-42f4-85d5-4f3e310ddd21" height=446 width=722>
+<img src = "https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/5dbfc3f9-ad63-43a2-9a44-b3fbac2c0154" height=446 width=722>
 </td></tr></table>
 </div>
 
