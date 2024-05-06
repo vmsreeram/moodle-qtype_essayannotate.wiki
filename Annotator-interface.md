@@ -36,10 +36,37 @@ above.
 **5. Select and delete** - The user can select an annotation object already added using the select tool. This object can then be translated. Delete option can be used to delete the currently selected annotation object
 
 
-Once the annotation is done, teacher can press the **Save and Exit** button to save the annotated file. Once the file is saved it will be shown under corrected documents in the question attempt. Also a default comment of Teacher has started grading is also added. In the below image it can be seen that after annotating dbms_report.pdf it is being shown under corrected documents and also the default comment is added.
+Once the annotation is done, teacher can press the **Save and Exit** button to save the annotated file. Once the file is saved it will be shown under corrected documents in the question attempt. Also a default comment of Teacher has started grading is also added. 
+
+## View after annotation
+
+### Teacher view
+
+In the below image it can be seen that after annotating dbms_report.pdf it is being shown under corrected documents and also the default comment is added.
 <div align="center">
 <table><tr><td>
     <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/a1850ee7-abd5-4e86-838e-7bae070b9f29" height=446 width=722>
 </td></tr></table>
 </div>
 
+After each annotation is saved two steps are added to the question attempt. First step contains the file that was annotated along with the user and time of annotation. Second step contains the comment made by teacher, if no comment was made then the default comment will be added. The below shows the Response History table after annotation of dbms_report.pdf.
+<div align="center">
+<table><tr><td>
+    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/6afc5de6-494f-4762-966e-700ca3d2f7df" height=446 width=722>
+</td></tr></table>
+</div>
+
+### Student view
+Once a file is annotated student can only see the default comment or comment made by teacher until the question attempt is graded.
+<div align="center">
+<table><tr><td>
+    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/2d046c80-182d-43e2-a1bb-ebea43d22d9a" height=446 width=722>
+</td></tr></table>
+</div>
+
+Once teacher has given grade to the question attempt student will be able to see all the annotated files and comment made by teacher.
+<div align="center">
+<table><tr><td>
+    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/d73e6b2a-414a-480a-8483-dfbb212b2787" height=446 width=722>
+</td></tr></table>
+</div>
