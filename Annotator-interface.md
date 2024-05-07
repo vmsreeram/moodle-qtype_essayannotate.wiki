@@ -62,7 +62,7 @@ Once a file is annotated, the student can only see the comment made by teacher (
 Once teacher has graded the question attempt, the student will be able to see all the annotated files and comment given by the teacher. In the Corrected Documents section, for image and text files, since they are converted to PDF for annotation, `_topdf` is appended to their file name and extension is also updated to .pdf.
 <div align="center">
 <table><tr><td>
-    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/d73e6b2a-414a-480a-8483-dfbb212b2787" width=722 height=auto>
+    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/b3cd1b27-7e7b-493a-b1a3-27d340b2bc13" width=722 height=auto>
 </td></tr></table>
 </div>
 
