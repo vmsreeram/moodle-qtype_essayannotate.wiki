@@ -1,90 +1,86 @@
 ## Reaching the annotator interface
-When teacher reviews a quiz attempt by student and clicks on **Make comment or override mark** of a question attempt, teacher is taken to comment.php where the annotate buttons are visible adjacent to each file uploaded by student.
+When a teacher reviews a quiz attempt by a student and clicks on `Make comment or override mark` for a question attempt, the teacher is taken to the grading page in a popup (URL ends with comment.php) where the `Annotate` buttons are visible adjacent to each file uploaded by the student.
 <div align = "center">
 <table><tr><td>
-<img src = "https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/5dbfc3f9-ad63-43a2-9a44-b3fbac2c0154" height=446 width=722>
+<img src = "https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/5dbfc3f9-ad63-43a2-9a44-b3fbac2c0154" width=722 height=auto>
 </td></tr></table>
 </div>
 
-On clicking the annotate button teacher is taken to the annotator interface.
+On clicking the `Annotate` button, the teacher is taken to the annotator interface.
 <div align="center">
 <table><tr><td>
-    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/e1c714b9-a951-4cfe-ad73-a5e284f9dd92" height=775 width=686>
+    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/e1c714b9-a951-4cfe-ad73-a5e284f9dd92" width=722 height=auto>
 </td></tr></table>
 </div>
 
-The various tools available in interface to annotate are the following - 
+The tools available in the interface to annotate are the following.
 
-**1. Freehand drawing** - This option allows for drawing and writing over the PDF. This
-could be possibly used for some circling of mistakes or providing feedback in the form
-of short sentences written by hand. The color of the brush can be selected from a
-list of colors. The drawing can be translated into different parts of the PDF. 
+**1. Stroke and fill color** 
+<img width="80" height=auto alt="Stroke and fill colors" src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/73331451/94fa4775-3bdf-43d8-af9c-5a3d98251550">: The stroke and fill color can be selected from a list of colors present in the UI. These are supported for all the options described below.
 
-**2. Highlight box**- The highlight box can be used to highlight any part of the
-PDF document, possibly to highlight a mistake made by the student. The highlight
-box is in fact a transparent rectangle. It can be scaled and translated. The fill color
-of the highlight box can be changed.
+**2. Freehand drawing** <img width="25" height=auto alt="Freehand drawing tool" src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/73331451/74871fe8-59f3-435d-865d-b0e3167ed892">: This option allows for drawing and writing over the PDF. This
+could be possibly used for some circling of mistakes or providing feedback in the form of short sentences written by hand. The color of the brush can be selected from a list of colors, however thickness of the brush can not be changed. The drawing can be translated into different parts of the file. 
 
-**3. Text box** - There is a text box using which we can add texts over
-the PDF, possible to provide a small paragraph of typed-in text as feedback to the
-student. The font size and color can be changed using the options present in the UI.
+**3. Text box** 
+<img width="25" height=auto alt="Text box tool" src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/73331451/f0ae352a-587b-4ace-917b-9226d6e32603">: There is a text box using which we can add texts over the file, possible to provide a small paragraph of typed-in text as feedback to the student. The font size and color can be changed.
 
-**4. Stroke and fill color** - The stroke and fill color can be selected from
-a list of colors present in the UI. These are supported for all the options described
-above.
-
-**5. Select and delete** - The user can select an annotation object already added using the select tool. This object can then be translated. Delete option can be used to delete the currently selected annotation object
+**4. Highlight box** <img width="25" height=auto alt="Highlight box tool" src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/73331451/474f3a86-f76f-424a-aec6-1dfd8c80a295">: The highlight box can be used to highlight any part of the file, possibly to highlight a mistake made by the student. The highlight box is in fact a translucent rectangle. It can be scaled and translated. The fill color of the highlight box can be changed.
 
 
-Once the annotation is done, teacher can press the **Save and Exit** button to save the annotated file. Once the file is saved it will be shown under corrected documents in the question attempt. Also a default comment of Teacher has started grading is also added. 
+**5. Select and delete** 
+<img width="25" height=auto alt="Select tool" src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/73331451/f8a84b2c-1db1-470c-8dc2-7a4518f27229"> <img width="25" height=auto alt="Delete tool" src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/73331451/f15913b4-9c08-4fd5-b19e-5a6a5ce0bc87">: The user can select an annotation object already added **in this session** using the select tool. This object can then be translated. Delete option is used to delete the currently selected annotation object.
+
+
+Once the annotation is done, the teacher can press the <img width="75" height=auto alt="Save and Exit" src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/73331451/c7582c39-3e54-4f1b-a366-68c496835c17"> button on the right side of the toolbar to save the annotated file and exit from the interface. Once the file is saved, it will be shown under **Corrected Documents** in the question attempt. Also, a default comment, "Teacher has started grading", will be given, provided the teacher did not give any comment to the question attempt prior to annotation. 
 
 ## View after annotation
 
-### Teacher view
+### Teacher's view
 
-In the below image it can be seen that after annotating dbms_report.pdf it is being shown under corrected documents and also the default comment is added.
+In the image below, it can be seen that after annotating dbms_report.pdf, it is being shown under the **Corrected Documents** section, and the default comment is also given.
 <div align="center">
 <table><tr><td>
-    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/a1850ee7-abd5-4e86-838e-7bae070b9f29" height=446 width=722>
+    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/a1850ee7-abd5-4e86-838e-7bae070b9f29" width=722 height=auto>
 </td></tr></table>
 </div>
 
-After each annotation is saved two steps are added to the question attempt. First step contains the file that was annotated along with the user and time of annotation. Second step contains the comment made by teacher, if no comment was made then the default comment will be added. The below shows the Response History table after annotation of dbms_report.pdf.
+After each annotation is saved, two steps are added to the question attempt. The first step contains the file that was annotated along with the time of annotation and user who performed the annotation. The second step contains the comment made by the teacher. Since the teacher did had not given any comment earlier, the default comment can be seen. The image below shows the Response History table after the annotation of dbms_report.pdf.
 <div align="center">
 <table><tr><td>
-    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/6afc5de6-494f-4762-966e-700ca3d2f7df" height=446 width=722>
+    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/6afc5de6-494f-4762-966e-700ca3d2f7df" width=722 height=auto>
 </td></tr></table>
 </div>
 
-### Student view
-Once a file is annotated student can only see the default comment or comment made by teacher until the question attempt is graded.
+### Student's view
+Once a file is annotated, the student can only see the comment made by teacher (or the default comment) until the question attempt is graded.
 <div align="center">
 <table><tr><td>
-    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/2d046c80-182d-43e2-a1bb-ebea43d22d9a" height=446 width=722>
+    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/2d046c80-182d-43e2-a1bb-ebea43d22d9a" width=722 height=auto>
 </td></tr></table>
 </div>
 
-Once teacher has given grade to the question attempt student will be able to see all the annotated files and comment made by teacher. For files with mime type image or text, since they are converted to PDF files for annotation, _topdf is appended to their file name and extension is also changed to .pdf.
+Once teacher has graded the question attempt, the student will be able to see all the annotated files and comment given by the teacher. In the Corrected Documents section, for image and text files, since they are converted to PDF for annotation, `_topdf` is appended to their file name and extension is also updated to .pdf.
 <div align="center">
 <table><tr><td>
-    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/d73e6b2a-414a-480a-8483-dfbb212b2787" height=446 width=722>
+    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/d73e6b2a-414a-480a-8483-dfbb212b2787" width=722 height=auto>
 </td></tr></table>
 </div>
 
 ## Behaviour for unsupported files
-PDF files and files with mime type as image or text are considered for annotation. Files with other mime types and files having supported mime types but having mismatch between mime type and file extension are not supported. When teacher tries to annotate an unsupported file the below error is shown - 
+The only supported files are PDF, image, or text files. Any other types of files are not supported. Note that, if the file extension is modified and uploaded, it may not be supported $^{\text{Note 1}}$. When the teacher tries to annotate an unsupported file the below error is shown. 
 <div align="center">
 <table><tr><td>
-    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/16db70be-dd69-42ab-97b7-5fecaec07e58" height=370 width=600>
+    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/16db70be-dd69-42ab-97b7-5fecaec07e58" width=600 height=auto>
+</td></tr></table>
+</div>
+Note 1: If the mime type and extension of the files mismatch and either of the indicates that the file is a PDF, the file is unsupported.
+
+## Incorrect dependency path or permissions
+If teacher is trying to annotate an image or text file but the path to ImageMagick (set by the admin user) is not correct or the lack of write permission of `moodledata/temp/essayPDF` directory, the below error is shown.
+<div align="center">
+<table><tr><td>
+    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/34bc5423-5a91-43f0-8819-29e9c5acb017" width=600 height=auto>
 </td></tr></table>
 </div>
 
-## Incorrect dependency path and permissions
-If teacher is trying to annotate a file with mime type image or text and the path to ImageMagick is not correct or there is some issue with permission of essayPDF directory present in temp directory of moodledata the below error is shown.
-<div align="center">
-<table><tr><td>
-    <img src="https://github.com/vmsreeram/moodle-qtype_essayannotate/assets/75631297/34bc5423-5a91-43f0-8819-29e9c5acb017" height=370 width=600>
-</td></tr></table>
-</div>
-
-For PDF with version > 1.4, Ghostscript is used to convert it to 1.4 as FPDF-FPDI supports only upto PDF version 1.4. When teacher is trying to annotate a PDF file with version > 1.4 and there is some issue with Ghostscript path, clicking Save and Exit button after annotation will show **Not able to save the file**.
+For PDF with version > 1.4, Ghostscript is used to convert it down to 1.4 because a dependency of annotator supports only upto PDF version 1.4. When the teacher is trying to annotate a PDF file with version > 1.4 but there is some issue with Ghostscript path, clicking `Save and Exit` button after annotation will show `Not able to save the file`.
