@@ -1,4 +1,3 @@
-# Frequently Asked Questions
 
 1. When I click <tt>Annotate</tt> button next to a student uploaded file, I see an error "Unsupported file".
 &emsp <details><summary>Answer</summary>It means that the file you're trying to annotate is not supported for annotation. Check whether there is a mismatch between file extension and type of file.<ul><li>If the file you're trying to annotate is a PDF file, check whether the file extension is <tt>.pdf</tt>. It is required that all PDF files must have a <tt>.pdf</tt> extension.<li>If the file you're trying to annotate is an image or text file, check whether the file extension is not <tt>.pdf</tt>. It is required that all files with <tt>.pdf</tt> extension must be a PDF file.<li>Any other file type (other than PDF, image, or text file) is not supported by the plugin.</ul></details>
