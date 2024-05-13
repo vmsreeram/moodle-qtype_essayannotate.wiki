@@ -1,6 +1,8 @@
 # Essay annotate question type
 The essay annotate question type is an extension to [essay question type](https://docs.moodle.org/404/en/Essay_question_type) that allows the teacher to annotate the files uploaded as attachments by the student in an answer. The file types supported include PDF and those with mime type **image or text** such as .png, .jpeg, .py, .c, .cpp, and .txt.
 
+Demo video is accessible [here](https://drive.google.com/file/d/1QYK3-3m5gYAD26cY32KZIQsvSra1U2C-/view?usp=sharing).
+
 Moodle versions 4.0 and later are supported.
 
 ## Settings page 
