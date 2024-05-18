@@ -91,9 +91,9 @@ Once teacher has graded the question attempt, the student will be able to see al
 </div>
 
 ## Behaviour for unsupported files
-The only supported files are PDF, image, or text files. Any other types of files are not supported. When the teacher tries to annotate an unsupported file the below error is shown. 
+Only PDF, image, or text files are supported. Any other file types are not supported. When the teacher tries to annotate an unsupported file, an error is shown.
 
 ## Incorrect dependency path or permissions
-If teacher is trying to annotate an image or text file but the path to ImageMagick (set by the admin user) is not correct or the lack of write permission of `moodledata/temp/essayPDF` directory, the below error is shown.
+If teacher is trying to annotate an image or text file but the path to ImageMagick (set by the admin user) is not correct or there is a lack of write permission for the `moodledata/temp/essayPDF` directory, an error (`Cannot read file`) is shown.
 
 For PDF with version > 1.4, Ghostscript is used to convert it down to 1.4 because a dependency of annotator supports only upto PDF version 1.4. When the teacher is trying to annotate a PDF file with version > 1.4 but there is some issue with Ghostscript path, clicking `Save and Exit` button after annotation will show `Not able to save the file`.
