@@ -91,7 +91,7 @@ Once teacher has graded the question attempt, the student will be able to see al
 </div>
 
 ## Behaviour for unsupported files
-Only PDF, image, or text files are supported. Any other file types are not supported. When the teacher tries to annotate an unsupported file, the error is shown.
+Only PDF, image, or text files are supported. Any other file types are not supported. When the teacher tries to annotate an unsupported file, an error (`Unsupported file`) is shown.
 
 ## Incorrect dependency path or permissions
 If teacher is trying to annotate an image or text file but the path to ImageMagick (set by the admin user) is not correct or there is a lack of write permission for the `moodledata/temp/essayPDF` directory, an error (`Cannot read file`) is shown.
